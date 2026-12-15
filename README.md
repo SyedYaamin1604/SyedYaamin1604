@@ -1,62 +1,96 @@
-<div style="text-align: center;">
-  <h1>Hi there, I'm Yaamin! 👋</h1>
+<div align="center">
 
-  <p>Welcome to my GitHub! I'm a <strong>Frontend Developer</strong> and a current <strong>Software Engineering</strong> student at the <strong>University of Karachi</strong>. Alongside my studies, I’m enrolled in the <strong>SMIT (Saylani Mass IT) Training Program</strong>, where I’m learning even more about web development and refining my skills.</p>
-  
-  <p>I love creating clean, responsive, and user-friendly websites and applications. My journey as a developer has been all about learning, experimenting, and building projects that not only look great but also work smoothly. Whether it’s a personal project or something for a client, I’m always excited to bring ideas to life with code!</p>
+<img src="./assets/header.svg" width="100%" alt="header" />
 
-  <h2>🚀 My Skills</h2>
-  <p>
-    <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" />
-    <img src="https://skillicons.dev/icons?i=html" alt="HTML5" />
-    <img src="https://skillicons.dev/icons?i=css" alt="CSS3" />
-    <img src="https://skillicons.dev/icons?i=react" alt="React" />
-    <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" />
-    <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" />
-    <img src="https://skillicons.dev/icons?i=mui" alt="Material UI" />
-    <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" />
-    <img src="https://skillicons.dev/icons?i=bootstrap" alt="Bootstrap" />
-    <img src="https://skillicons.dev/icons?i=git" alt="Git" />
-    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
-    <img src="https://skillicons.dev/icons?i=vscode" alt="Visual Studio Code" />
-    <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" />
-  </p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-syedyaamin16.web.app-38bdf8?style=for-the-badge&logo=firebase&logoColor=000000&labelColor=0a0a0a)](https://syedyaamin16.web.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-syedyaamin-38bdf8?style=for-the-badge&logo=linkedin&logoColor=000000&labelColor=0a0a0a)](https://www.linkedin.com/in/syedyaamin)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-38bdf8?style=for-the-badge&logo=gmail&logoColor=000000&labelColor=0a0a0a)](mailto:syedyaamin1604@gmail.com)
 
-  <h2>🔥 Cool Projects I've Worked On</h2>
+<img src="https://komarev.com/ghpvc/?username=SyedYaamin1604&color=38bdf8&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
 
-  <h3><a href="https://github.com/yaamin/portfolio">Portfolio Website</a></h3>
-  <p>This is my personal portfolio where I showcase all the projects I’ve built so far. It’s clean, minimal, and fully responsive!</p>
-  <p><strong>Tech Stack</strong>: HTML, CSS, JavaScript</p>
-  <p><strong>Features</strong>: A sleek design, responsive layout, and some cool interactive elements.</p>
-  <p><strong>Check it out</strong>: <a href="#">Live Demo</a></p>
+</div>
 
-  <h3><a href="https://github.com/yaamin/weather-app">Weather App</a></h3>
-  <p>Ever wonder what the weather’s like anywhere in the world? This app lets you search for any city and get live weather updates!</p>
-  <p><strong>Tech Stack</strong>: React.js, Axios, OpenWeather API</p>
-  <p><strong>Features</strong>: Search functionality, real-time data, and responsive design for all devices.</p>
-  <p><strong>See it in action</strong>: <a href="#">Live Demo</a></p>
+<br/>
 
-  <h3><a href="https://github.com/yaamin/ecommerce-website">E-commerce Website</a></h3>
-  <p>A simple e-commerce platform where users can browse products, view details, and add items to a shopping cart.</p>
-  <p><strong>Tech Stack</strong>: React.js, Firebase, CSS</p>
-  <p><strong>Features</strong>: Product filtering, responsive design, and cart functionality.</p>
-  <p><strong>Take a look</strong>: <a href="#">Live Demo</a></p>
+<img src="./assets/sec-whoami.svg" width="100%" alt="whoami" />
 
-  <h2>🌱 What I’m Learning Right Now</h2>
-  <p>I’m always learning and improving! Right now, I’m focusing on:</p>
-  <ul>
-    <li><strong>Advanced React</strong> (hooks, state management with Redux)</li>
-    <li><strong>Backend Development</strong> (getting comfortable with Node.js and Express)</li>
-    <li><strong>Improving Web Performance</strong> and making sites faster</li>
-    <li><strong>Building Full-Stack Apps</strong> to enhance my overall development skills</li>
-  </ul>
+<img src="./assets/whoami.svg" width="100%" alt="whoami card" />
 
-  <h2>🎯 My Goals</h2>
-  <p>My goal is to become a skilled full-stack developer who builds meaningful and user-focused web applications. I want to create projects that make a difference, whether for fun, for work, or to solve real-world problems. I’m also really excited about collaborating with other developers and learning from their experiences!</p>
+<br/>
 
-  <h2>📫 Let’s Connect!</h2>
-  <p>I’d love to connect with fellow developers or anyone interested in collaborating on exciting projects. Feel free to drop me a message or check out my work below!</p>
-  <p><strong>Email</strong>: yaamin@example.com</p>
-  <p><strong>LinkedIn</strong>: <a href="https://linkedin.com/in/yaamin">Yaamin's LinkedIn</a></p>
-  <p><strong>Portfolio</strong>: <a href="https://yaamin-portfolio.com">Yaamin's Portfolio</a></p>
+<img src="./assets/status.svg" width="100%" alt="Building, Learning, Open to" />
+
+<br/>
+
+<img src="./assets/sec-stack.svg" width="100%" alt="Tech Stack" />
+
+<h3 align="center">Frontend</h3>
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="56" height="56" alt="React" /><br/><sub><b>React</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="56" height="56" alt="Next.js" /><br/><sub><b>Next.js</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="56" height="56" alt="TypeScript" /><br/><sub><b>TypeScript</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="56" height="56" alt="JavaScript" /><br/><sub><b>JavaScript</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=angular&theme=dark" width="56" height="56" alt="Angular" /><br/><sub><b>Angular</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=redux&theme=dark" width="56" height="56" alt="Redux" /><br/><sub><b>Redux</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="56" height="56" alt="Tailwind" /><br/><sub><b>Tailwind</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="56" height="56" alt="HTML5" /><br/><sub><b>HTML5</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="56" height="56" alt="CSS3" /><br/><sub><b>CSS3</b></sub></td>
+</tr>
+</table>
+</div>
+
+<h3 align="center">Backend and Database</h3>
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="56" height="56" alt="Node.js" /><br/><sub><b>Node.js</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="56" height="56" alt="Express" /><br/><sub><b>Express</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="56" height="56" alt="MongoDB" /><br/><sub><b>MongoDB</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="56" height="56" alt="Firebase" /><br/><sub><b>Firebase</b></sub></td>
+</tr>
+</table>
+</div>
+
+<h3 align="center">Tools</h3>
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="56" height="56" alt="Git" /><br/><sub><b>Git</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="56" height="56" alt="GitHub" /><br/><sub><b>GitHub</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="56" height="56" alt="Postman" /><br/><sub><b>Postman</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="56" height="56" alt="VS Code" /><br/><sub><b>VS Code</b></sub></td>
+<td align="center" width="140"><img src="https://skillicons.dev/icons?i=framer&theme=dark" width="56" height="56" alt="Framer Motion" /><br/><sub><b>Framer Motion</b></sub></td>
+</tr>
+</table>
+</div>
+
+<img src="./assets/sec-skills.svg" width="100%" alt="Skills in Detail" />
+
+<img src="./assets/skills.svg" width="100%" alt="Skills card" />
+
+<br/>
+
+<img src="./assets/sec-exp.svg" width="100%" alt="Experience" />
+
+<img src="./assets/experience.svg" width="100%" alt="Experience timeline" />
+
+<br/>
+
+<img src="./assets/sec-connect.svg" width="100%" alt="Let's Connect" />
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=38bdf8)](mailto:syedyaamin1604@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0a0a0a?style=for-the-badge&logo=firebase&logoColor=38bdf8)](https://syedyaamin16.web.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=38bdf8)](https://www.linkedin.com/in/syedyaamin)
+
+<img src="./assets/footer.svg" width="100%" alt="Footer" />
+
 </div>
