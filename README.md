@@ -2,6 +2,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07090d,55:0a101b,100:38bdf8&height=230&section=header&text=Syed%20Yaamin&fontSize=58&fontColor=f8fafc&fontAlignY=38&animation=twinkling&desc=FULL%20STACK%20DEVELOPER&descAlignY=60&descSize=16" alt="Syed Yaamin - Full Stack Developer" />
 
+<a href="https://syedyaamin16.web.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=Crafting+full-stack+web+apps;MongoDB+%C2%B7+Express+%C2%B7+React+%C2%B7+Node.js;Next.js+%C2%B7+TypeScript+%C2%B7+Angular;Secure+APIs.+Clean+data+models.+Polished+UIs." alt="Crafting full-stack web apps" />
+</a>
+
 <img src="https://img.shields.io/badge/AVAILABLE%20FOR%20WORK-10b981?style=for-the-badge&labelColor=0a0a0a&label=%E2%97%8F" alt="Available for work" />
 
 <br/>
@@ -13,14 +17,7 @@
 
 </div>
 
-```ts
-export const profile = {
-  role: "Full Stack Engineer",
-  craft: "Performance & UI",
-  site: "syedyaamin16.web.app",
-  shipping: true,
-};
-```
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=1700&pause=500&color=38BDF8&vCenter=true&multiline=true&repeat=false&width=520&height=170&lines=export+const+profile+%3D+%7B;%C2%A0%C2%A0role%3A+%22Full+Stack+Engineer%22%2C;%C2%A0%C2%A0craft%3A+%22Performance+%26+UI%22%2C;%C2%A0%C2%A0site%3A+%22syedyaamin16.web.app%22%2C;%C2%A0%C2%A0shipping%3A+true%2C;%7D%3B" alt="export const profile = { role: Full Stack Engineer, craft: Performance and UI, site: syedyaamin16.web.app, shipping: true }" />
 
 <div align="center">
 
@@ -58,7 +55,9 @@ Built 2 production React websites, handled REST APIs, and redesigned the interna
 </tr>
 </table>
 
-<h2 align="center">🛠 Tech Stack &amp; Ecosystem</h2>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=800&size=26&duration=2200&pause=60000&color=38BDF8&center=true&vCenter=true&width=700&height=60&repeat=false&lines=Tech+Stack+%26+Ecosystem" alt="Tech Stack and Ecosystem" />
+</div>
 
 <div align="center">
 
@@ -68,7 +67,9 @@ Built 2 production React websites, handled REST APIs, and redesigned the interna
 
 </div>
 
-<h2 align="center">🚀 Selected Works &amp; Case Studies</h2>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=800&size=26&duration=2200&pause=60000&color=38BDF8&center=true&vCenter=true&width=700&height=60&repeat=false&lines=Selected+Works+%26+Case+Studies" alt="Selected Works and Case Studies" />
+</div>
 
 <table>
 <tr>
@@ -113,7 +114,9 @@ Built 2 production React websites, handled REST APIs, and redesigned the interna
 </tr>
 </table>
 
-<h2 align="center">📈 Contribution Activity &amp; Analytics</h2>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=800&size=26&duration=2200&pause=60000&color=38BDF8&center=true&vCenter=true&width=760&height=60&repeat=false&lines=Contribution+Activity+%26+Analytics" alt="Contribution Activity and Analytics" />
+</div>
 
 <div align="center">
 
@@ -130,7 +133,7 @@ Built 2 production React websites, handled REST APIs, and redesigned the interna
 
 <div align="center">
 
-<h3>Let’s build something extraordinary.</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=800&size=26&duration=2500&pause=1500&color=F8FAFC&center=true&vCenter=true&width=760&height=55&lines=Let%E2%80%99s+build+something+extraordinary." alt="Let's build something extraordinary." />
 
 Currently open to <b>freelance projects</b> and <b>full-time opportunities</b>.
 
@@ -140,6 +143,6 @@ Currently open to <b>freelance projects</b> and <b>full-time opportunities</b>.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-syedyaamin-0a66c2?style=for-the-badge&labelColor=0a0a0a)](https://www.linkedin.com/in/syedyaamin/)
 [![Email](https://img.shields.io/badge/Email-syedyaamin1604@gmail.com-0a0a0a?style=for-the-badge&logo=gmail&logoColor=38bdf8)](mailto:syedyaamin1604@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,55:0a101b,100:07090d&height=100&section=footer" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,55:0a101b,100:07090d&height=110&section=footer&text=Thanks%20for%20visiting&fontSize=22&fontColor=f8fafc&fontAlignY=68&animation=fadeIn" alt="" />
 
 </div>
