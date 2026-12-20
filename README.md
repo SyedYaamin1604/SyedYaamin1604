@@ -58,7 +58,7 @@ Built 2 production React websites, handled REST APIs, and redesigned the interna
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&section=header&height=80&text=Tech%20Stack%20%26%20Ecosystem&fontSize=34&fontColor=f8fafc&fontAlignY=55" width="100%" alt="Tech Stack and Ecosystem" />
+<h2 align="center">🛠 Tech Stack &amp; Ecosystem</h2>
 
 <div align="center">
 
@@ -68,7 +68,7 @@ Built 2 production React websites, handled REST APIs, and redesigned the interna
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&section=header&height=80&text=Selected%20Works%20%26%20Case%20Studies&fontSize=34&fontColor=f8fafc&fontAlignY=55" width="100%" alt="Selected Works and Case Studies" />
+<h2 align="center">🚀 Selected Works &amp; Case Studies</h2>
 
 <table>
 <tr>
@@ -113,16 +113,16 @@ Built 2 production React websites, handled REST APIs, and redesigned the interna
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&section=header&height=80&text=Contribution%20Activity%20%26%20Analytics&fontSize=34&fontColor=f8fafc&fontAlignY=55" width="100%" alt="Contribution Activity and Analytics" />
+<h2 align="center">📈 Contribution Activity &amp; Analytics</h2>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SyedYaamin1604&bg_color=0a0a0a&color=38bdf8&line=38bdf8&point=f8fafc&area=true&area_color=38bdf8&hide_border=true&title_color=38bdf8" alt="Contribution graph" />
+<img src="https://ghchart.rshah.org/38bdf8/SyedYaamin1604" width="90%" alt="Contribution heatmap" />
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=SyedYaamin1604&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0a0a0a&title_color=38bdf8&text_color=e5e7eb&icon_color=38bdf8&ring_color=38bdf8" alt="GitHub stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SyedYaamin1604&layout=compact&langs_count=6&hide_border=true&bg_color=0a0a0a&title_color=38bdf8&text_color=e5e7eb" alt="Most used languages" />
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=SyedYaamin1604&hide_border=true&background=0a0a0a&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=e5e7eb&currStreakNum=ffffff&sideNums=ffffff&dates=9ca3af" alt="GitHub streak" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SyedYaamin1604&layout=compact&langs_count=6&hide_border=true&bg_color=0a0a0a&title_color=38bdf8&text_color=e5e7eb" alt="Most used languages" />
+<img height="170" src="https://streak-stats.demolab.com?user=SyedYaamin1604&hide_border=true&background=0a0a0a&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=e5e7eb&currStreakNum=ffffff&sideNums=ffffff&dates=9ca3af" alt="GitHub streak" />
 
 </div>
 
