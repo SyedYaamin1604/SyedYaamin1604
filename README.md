@@ -1,159 +1,145 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,55:0c4a6e,100:38bdf8&height=240&section=header&text=Syed%20Yaamin&fontSize=62&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Full-Stack%20Web%20Developer%20%C2%B7%20MERN%20Stack&descAlignY=60&descSize=20" alt="Syed Yaamin - Full-Stack Web Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07090d,55:0a101b,100:38bdf8&height=230&section=header&text=Syed%20Yaamin&fontSize=58&fontColor=f8fafc&fontAlignY=38&animation=twinkling&desc=FULL%20STACK%20DEVELOPER&descAlignY=60&descSize=16" alt="Syed Yaamin - Full Stack Developer" />
 
-<a href="https://syedyaamin16.web.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=48&lines=Crafting+full-stack+web+apps;MongoDB+%C2%B7+Express+%C2%B7+React+%C2%B7+Node.js;Next.js+%C2%B7+TypeScript+%C2%B7+Angular;Secure+APIs.+Clean+data+models.+Polished+UIs." alt="Typing animation" />
-</a>
+<img src="https://img.shields.io/badge/AVAILABLE%20FOR%20WORK-10b981?style=for-the-badge&labelColor=0a0a0a&label=%E2%97%8F" alt="Available for work" />
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-syedyaamin16.web.app-38bdf8?style=for-the-badge&logo=firebase&logoColor=000000&labelColor=0a0a0a)](https://syedyaamin16.web.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-syedyaamin-38bdf8?style=for-the-badge&logo=linkedin&logoColor=000000&labelColor=0a0a0a)](https://www.linkedin.com/in/syedyaamin)
-[![Email](https://img.shields.io/badge/Email-syedyaamin1604@gmail.com-38bdf8?style=for-the-badge&logo=gmail&logoColor=000000&labelColor=0a0a0a)](mailto:syedyaamin1604@gmail.com)
-
-<img src="https://komarev.com/ghpvc/?username=SyedYaamin1604&color=38bdf8&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
+![MERN](https://img.shields.io/badge/MERN-0f172a?style=flat-square&labelColor=0f172a&color=0f172a)
+![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=38bdf8)
+![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=38bdf8)
+![Angular](https://img.shields.io/badge/Angular-0f172a?style=flat-square&logo=angular&logoColor=38bdf8)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&section=header&height=80&text=whoami&fontSize=36&fontColor=38bdf8&fontAlignY=55" width="100%" alt="whoami" />
-
 ```ts
-const syed = {
-  role: "Full-Stack Web Developer",
-  stack: ["MongoDB", "Express", "React", "Node.js", "Next.js", "TypeScript", "Angular"],
-  education: "BS Software Engineering, University of Karachi (2024 – present)",
-  location: "Karachi, Pakistan",
-  currently: ["Freelancing on client websites", "Live Angular production project"],
-  learning: "Angular Specialization (Coursera)",
-  openTo: ["Full-stack / MERN roles", "Internships", "On-site or hybrid"],
+export const profile = {
+  role: "Full Stack Engineer",
+  craft: "Performance & UI",
+  site: "syedyaamin16.web.app",
+  shipping: true,
 };
 ```
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🏗️ Building</h3>
-      Full-stack apps on the MERN stack, from REST APIs and data models to responsive UIs.
-    </td>
-    <td width="33%" valign="top">
-      <h3>📚 Learning</h3>
-      Angular Specialization on Coursera, focused on enterprise-level apps with TypeScript.
-    </td>
-    <td width="33%" valign="top">
-      <h3>🤝 Open to</h3>
-      Full-stack / MERN developer roles and internships, on-site or hybrid in Karachi.
-    </td>
-  </tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&section=header&height=80&text=Tech%20Stack&fontSize=36&fontColor=38bdf8&fontAlignY=55" width="100%" alt="Tech Stack" />
-
-<h3 align="center">Frontend</h3>
-
-<div align="center">
-<table>
-<tr>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="56" height="56" alt="React" /><br/><sub><b>React</b></sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="56" height="56" alt="Next.js" /><br/><sub><b>Next.js</b></sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="56" height="56" alt="TypeScript" /><br/><sub><b>TypeScript</b></sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="56" height="56" alt="JavaScript" /><br/><sub><b>JavaScript</b></sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=angular&theme=dark" width="56" height="56" alt="Angular" /><br/><sub><b>Angular</b></sub></td>
-</tr>
-<tr>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=redux&theme=dark" width="56" height="56" alt="Redux" /><br/><sub><b>Redux</b></sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="56" height="56" alt="Tailwind" /><br/><sub><b>Tailwind</b></sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="56" height="56" alt="HTML5" /><br/><sub><b>HTML5</b></sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="56" height="56" alt="CSS3" /><br/><sub><b>CSS3</b></sub></td>
-<td align="center" width="140"><img src="https://cdn.simpleicons.org/framer/38bdf8" width="44" height="56" alt="Framer Motion" /><br/><sub><b>Framer Motion</b></sub></td>
-</tr>
-</table>
-</div>
-
-<h3 align="center">Backend and Database</h3>
-
-<div align="center">
-<table>
-<tr>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="56" height="56" alt="Node.js" /><br/><sub><b>Node.js</b></sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="56" height="56" alt="Express" /><br/><sub><b>Express</b></sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="56" height="56" alt="MongoDB" /><br/><sub><b>MongoDB</b></sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="56" height="56" alt="Firebase" /><br/><sub><b>Firebase</b></sub></td>
-</tr>
-</table>
-</div>
-
-<h3 align="center">Tools</h3>
-
-<div align="center">
-<table>
-<tr>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="56" height="56" alt="Git" /><br/><sub><b>Git</b></sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="56" height="56" alt="GitHub" /><br/><sub><b>GitHub</b></sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="56" height="56" alt="Postman" /><br/><sub><b>Postman</b></sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="56" height="56" alt="VS Code" /><br/><sub><b>VS Code</b></sub></td>
-</tr>
-</table>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&section=header&height=80&text=Skills%20in%20Detail&fontSize=36&fontColor=38bdf8&fontAlignY=55" width="100%" alt="Skills in Detail" />
-
 <div align="center">
 
-**Frontend**<br/>
-![React.js](https://img.shields.io/badge/-React.js-0c2535?style=flat-square&logo=react&logoColor=38bdf8)
-![Next.js](https://img.shields.io/badge/-Next.js-0c2535?style=flat-square&logo=nextdotjs&logoColor=38bdf8)
-![TypeScript](https://img.shields.io/badge/-TypeScript-0c2535?style=flat-square&logo=typescript&logoColor=38bdf8)
-![JavaScript](https://img.shields.io/badge/-JavaScript%20(ES6+)-0c2535?style=flat-square&logo=javascript&logoColor=38bdf8)
-![Angular](https://img.shields.io/badge/-Angular-0c2535?style=flat-square&logo=angular&logoColor=38bdf8)
-![Redux Toolkit](https://img.shields.io/badge/-Redux%20Toolkit-0c2535?style=flat-square&logo=redux&logoColor=38bdf8)
-![React Router](https://img.shields.io/badge/-React%20Router-0c2535?style=flat-square&logo=reactrouter&logoColor=38bdf8)
-![HTML5](https://img.shields.io/badge/-HTML5-0c2535?style=flat-square&logo=html5&logoColor=38bdf8)
-![CSS3](https://img.shields.io/badge/-CSS3-0c2535?style=flat-square&logo=css3&logoColor=38bdf8)
-
-**Backend**<br/>
-![Node.js](https://img.shields.io/badge/-Node.js-0c2535?style=flat-square&logo=nodedotjs&logoColor=38bdf8)
-![Express.js](https://img.shields.io/badge/-Express.js-0c2535?style=flat-square&logo=express&logoColor=38bdf8)
-![RESTful APIs](https://img.shields.io/badge/-RESTful%20APIs-0c2535?style=flat-square)
-![JWT](https://img.shields.io/badge/-JWT%20authentication-0c2535?style=flat-square&logo=jsonwebtokens&logoColor=38bdf8)
-![RBAC](https://img.shields.io/badge/-Role--based%20access%20control-0c2535?style=flat-square)
-![Multer](https://img.shields.io/badge/-Multer-0c2535?style=flat-square)
-
-**Database**<br/>
-![MongoDB](https://img.shields.io/badge/-MongoDB-0c2535?style=flat-square&logo=mongodb&logoColor=38bdf8)
-![Mongoose](https://img.shields.io/badge/-Mongoose-0c2535?style=flat-square&logo=mongoose&logoColor=38bdf8)
-![Data modeling](https://img.shields.io/badge/-Data%20modeling-0c2535?style=flat-square)
-![Atomic transactions](https://img.shields.io/badge/-Atomic%20transactions-0c2535?style=flat-square)
-
-**UI and Styling**<br/>
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-0c2535?style=flat-square&logo=tailwindcss&logoColor=38bdf8)
-![Framer Motion](https://img.shields.io/badge/-Framer%20Motion-0c2535?style=flat-square&logo=framer&logoColor=38bdf8)
-![Responsive design](https://img.shields.io/badge/-Responsive%20design-0c2535?style=flat-square)
-![React Hook Form](https://img.shields.io/badge/-React%20Hook%20Form-0c2535?style=flat-square&logo=reacthookform&logoColor=38bdf8)
-
-**Tools**<br/>
-![Git](https://img.shields.io/badge/-Git-0c2535?style=flat-square&logo=git&logoColor=38bdf8)
-![GitHub](https://img.shields.io/badge/-GitHub-0c2535?style=flat-square&logo=github&logoColor=38bdf8)
-![Postman](https://img.shields.io/badge/-Postman-0c2535?style=flat-square&logo=postman&logoColor=38bdf8)
-![VS Code](https://img.shields.io/badge/-VS%20Code-0c2535?style=flat-square&logo=visualstudiocode&logoColor=38bdf8)
+[![Portfolio](https://img.shields.io/badge/Portfolio-syedyaamin16.web.app-38bdf8?style=for-the-badge&labelColor=0a0a0a)](https://syedyaamin16.web.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-syedyaamin-0a66c2?style=for-the-badge&labelColor=0a0a0a)](https://www.linkedin.com/in/syedyaamin/)
+[![Resume](https://img.shields.io/badge/Resume-Download%20PDF-38bdf8?style=for-the-badge&labelColor=0a0a0a)](https://syedyaamin16.web.app/assets/SyedYaamin_Resume-xGkHxynz.pdf)
+[![Hire Me](https://img.shields.io/badge/Hire%20Me-Let's%20Talk-10b981?style=for-the-badge&labelColor=0a0a0a)](https://syedyaamin16.web.app/contact)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&section=header&height=80&text=Experience&fontSize=36&fontColor=38bdf8&fontAlignY=55" width="100%" alt="Experience" />
+<br/>
 
-| Period | Role | What I did |
-| :-- | :-- | :-- |
-| **Dec 2025 – Present** | **Freelance Web Developer** | Responsive brand websites in React and TypeScript that match each client's identity, plus scalable components for a live Angular production project. |
-| **Sep 2025 – Dec 2025** | **Front-End Developer** (promoted from Intern)<br/>Onsite Digital Agency | Two professional React websites with UI construction and API integration, and a custom attendance portal built from real business requirements. |
+<table>
+<tr>
+<td width="52%" valign="top">
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&section=header&height=80&text=Let%27s%20Connect&fontSize=36&fontColor=38bdf8&fontAlignY=55" width="100%" alt="Let's Connect" />
+<h3>&lt;/&gt; Who I Am</h3>
+<p>I’m <b>Syed Yaamin</b>, a Full Stack Developer specializing in the <b>MERN stack</b> and <b>Next.js</b>, with production experience in <b>TypeScript</b>, <b>Tailwind CSS</b>, and <b>Angular</b>.</p>
+<p>I turn ideas into <b>fast, scalable digital products</b>, from secure REST APIs and clean data models to responsive, high-craft user interfaces.</p>
+<p>⚡ <b>Focus:</b> UI/UX performance &amp; modular architecture<br/>
+🌐 <b>Portfolio:</b> <a href="https://syedyaamin16.web.app/">syedyaamin16.web.app</a></p>
+
+</td>
+<td width="48%" valign="top">
+
+<h3>🧭 Professional Journey</h3>
+<p><b>Full Stack Developer</b> • <i>Freelance</i><br/>
+<code>DEC 2025 – PRESENT</code><br/>
+Delivering React &amp; TypeScript brand websites and contributing to a live Angular production app.</p>
+<p><b>Front End Developer Intern</b> • <i>Onsite Digital Agency</i><br/>
+<code>SEP 2025 – DEC 2025</code><br/>
+Built 2 production React websites, handled REST APIs, and redesigned the internal Attendance Portal.</p>
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=transparent&section=header&height=80&text=Tech%20Stack%20%26%20Ecosystem&fontSize=34&fontColor=f8fafc&fontAlignY=55" width="100%" alt="Tech Stack and Ecosystem" />
 
 <div align="center">
 
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,tailwind,mui,bootstrap&theme=dark" alt="Frontend stack" />
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,postman,git,github&theme=dark" alt="Backend and tools" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=transparent&section=header&height=80&text=Selected%20Works%20%26%20Case%20Studies&fontSize=34&fontColor=f8fafc&fontAlignY=55" width="100%" alt="Selected Works and Case Studies" />
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<sub><code>01 / CASE STUDY</code></sub><br/>
+<h3>Onsite Design Lab Portfolio</h3>
+<sub><b>ONSITE DIGITAL AGENCY • LEAD DEVELOPER</b></sub>
+<p>Led WordPress → React UI/UX performance reconstruction for high-speed responsive rendering.</p>
+<img src="https://img.shields.io/badge/React-0a0a0a?style=flat-square&logo=react&logoColor=38bdf8" alt="React" />
+<img src="https://img.shields.io/badge/Tailwind-0a0a0a?style=flat-square&logo=tailwindcss&logoColor=38bdf8" alt="Tailwind" />
+<img src="https://img.shields.io/badge/Framer%20Motion-0a0a0a?style=flat-square&logo=framer&logoColor=38bdf8" alt="Framer Motion" />
+</td>
+<td width="50%" valign="top">
+<sub><code>02 / CASE STUDY</code></sub><br/>
+<h3>Onsite Digital Agency Portfolio</h3>
+<sub><b>ONSITE DIGITAL AGENCY • FRONTEND ENGINEER</b></sub>
+<p>Migrated agency site to modular React architecture, achieving <b>2× faster load times</b>.</p>
+<img src="https://img.shields.io/badge/React-0a0a0a?style=flat-square&logo=react&logoColor=38bdf8" alt="React" />
+<img src="https://img.shields.io/badge/JavaScript-0a0a0a?style=flat-square&logo=javascript&logoColor=38bdf8" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Tailwind-0a0a0a?style=flat-square&logo=tailwindcss&logoColor=38bdf8" alt="Tailwind" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub><code>03 / CASE STUDY</code></sub><br/>
+<h3>Attendance Portal Redesign</h3>
+<sub><b>ONSITE DIGITAL AGENCY • UI DEVELOPER</b></sub>
+<p>Complete responsive redesign of the internal company portal matching official agency branding.</p>
+<img src="https://img.shields.io/badge/HTML5-0a0a0a?style=flat-square&logo=html5&logoColor=38bdf8" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-0a0a0a?style=flat-square&logo=css3&logoColor=38bdf8" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-0a0a0a?style=flat-square&logo=javascript&logoColor=38bdf8" alt="JavaScript" />
+</td>
+<td width="50%" valign="top">
+<sub><code>04 / PERSONAL R&amp;D LAB</code></sub><br/>
+<h3>Blog Website • Buy Sell Corner • Weatherly</h3>
+<sub><b>FULL-STACK &amp; API EXPERIMENTS</b></sub>
+<p>Firebase CMS blogging platform, responsive marketplace with cart, and live weather API app.</p>
+<img src="https://img.shields.io/badge/React-0a0a0a?style=flat-square&logo=react&logoColor=38bdf8" alt="React" />
+<img src="https://img.shields.io/badge/Firebase-0a0a0a?style=flat-square&logo=firebase&logoColor=38bdf8" alt="Firebase" />
+<img src="https://img.shields.io/badge/REST%20API-0a0a0a?style=flat-square" alt="REST API" />
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=transparent&section=header&height=80&text=Contribution%20Activity%20%26%20Analytics&fontSize=34&fontColor=f8fafc&fontAlignY=55" width="100%" alt="Contribution Activity and Analytics" />
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SyedYaamin1604&bg_color=0a0a0a&color=38bdf8&line=38bdf8&point=f8fafc&area=true&area_color=38bdf8&hide_border=true&title_color=38bdf8" alt="Contribution graph" />
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=SyedYaamin1604&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0a0a0a&title_color=38bdf8&text_color=e5e7eb&icon_color=38bdf8&ring_color=38bdf8" alt="GitHub stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SyedYaamin1604&layout=compact&langs_count=6&hide_border=true&bg_color=0a0a0a&title_color=38bdf8&text_color=e5e7eb" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=SyedYaamin1604&hide_border=true&background=0a0a0a&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=e5e7eb&currStreakNum=ffffff&sideNums=ffffff&dates=9ca3af" alt="GitHub streak" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<h3>Let’s build something extraordinary.</h3>
+
+Currently open to <b>freelance projects</b> and <b>full-time opportunities</b>.
+
+<br/><br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-syedyaamin16.web.app-38bdf8?style=for-the-badge&labelColor=0a0a0a)](https://syedyaamin16.web.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-syedyaamin-0a66c2?style=for-the-badge&labelColor=0a0a0a)](https://www.linkedin.com/in/syedyaamin/)
 [![Email](https://img.shields.io/badge/Email-syedyaamin1604@gmail.com-0a0a0a?style=for-the-badge&logo=gmail&logoColor=38bdf8)](mailto:syedyaamin1604@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0a0a0a?style=for-the-badge&logo=firebase&logoColor=38bdf8)](https://syedyaamin16.web.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=38bdf8)](https://www.linkedin.com/in/syedyaamin)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,55:0c4a6e,100:000000&height=100&section=footer" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,55:0a101b,100:07090d&height=100&section=footer" alt="" />
 
 </div>
