@@ -10,7 +10,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-syedyaamin16.web.app-38bdf8?style=for-the-badge&logo=firebase&logoColor=000000&labelColor=0a0a0a)](https://syedyaamin16.web.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-syedyaamin-38bdf8?style=for-the-badge&logo=linkedin&logoColor=000000&labelColor=0a0a0a)](https://www.linkedin.com/in/syedyaamin)
-[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-38bdf8?style=for-the-badge&logo=gmail&logoColor=000000&labelColor=0a0a0a)](mailto:syedyaamin1604@gmail.com)
+[![Email](https://img.shields.io/badge/Email-syedyaamin1604@gmail.com-38bdf8?style=for-the-badge&logo=gmail&logoColor=000000&labelColor=0a0a0a)](mailto:syedyaamin1604@gmail.com)
 
 <img src="https://komarev.com/ghpvc/?username=SyedYaamin1604&color=38bdf8&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
 
@@ -65,7 +65,7 @@ const syed = {
 <td align="center" width="140"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="56" height="56" alt="Tailwind" /><br/><sub><b>Tailwind</b></sub></td>
 <td align="center" width="140"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="56" height="56" alt="HTML5" /><br/><sub><b>HTML5</b></sub></td>
 <td align="center" width="140"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="56" height="56" alt="CSS3" /><br/><sub><b>CSS3</b></sub></td>
-<td align="center" width="140"><img src="https://skillicons.dev/icons?i=framer&theme=light" width="56" height="56" alt="Framer Motion" /><br/><sub><b>Framer Motion</b></sub></td>
+<td align="center" width="140"><img src="https://cdn.simpleicons.org/framer/38bdf8" width="44" height="56" alt="Framer Motion" /><br/><sub><b>Framer Motion</b></sub></td>
 </tr>
 </table>
 </div>
@@ -150,7 +150,7 @@ const syed = {
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=38bdf8)](mailto:syedyaamin1604@gmail.com)
+[![Email](https://img.shields.io/badge/Email-syedyaamin1604@gmail.com-0a0a0a?style=for-the-badge&logo=gmail&logoColor=38bdf8)](mailto:syedyaamin1604@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0a0a0a?style=for-the-badge&logo=firebase&logoColor=38bdf8)](https://syedyaamin16.web.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=38bdf8)](https://www.linkedin.com/in/syedyaamin)
 
