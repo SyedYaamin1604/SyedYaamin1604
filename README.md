@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07090d,55:0a101b,100:38bdf8&height=230&section=header&text=Syed%20Yaamin&fontSize=58&fontColor=f8fafc&fontAlignY=38&animation=twinkling&desc=FULL%20STACK%20DEVELOPER&descAlignY=60&descSize=16" width="100%" alt="Syed Yaamin, Full Stack Developer" />
+<img src="./header.svg" width="100%" alt="Syed Yaamin, Full Stack Developer" />
 
 <a href="https://syedyaamin16.web.app/">
   <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=Crafting+full-stack+web+apps;MongoDB+%C2%B7+Express+%C2%B7+React+%C2%B7+Node.js;Next.js+%C2%B7+TypeScript+%C2%B7+Angular;Secure+APIs.+Clean+data+models.+Polished+UIs." alt="Crafting full-stack web apps" />
@@ -23,9 +23,13 @@ I’m **Syed Yaamin**, a Full Stack Developer specializing in the **MERN stack**
 
 ## 🧊 My Portfolio, Now in 3D
 
+<div align="center">
+
 | Scroll | Interact | Explore |
 |:---:|:---:|:---:|
 | Reversible 3D scroll animations | Flip cards and tilt effects | Honeycomb skills and particle background |
+
+</div>
 
 ## 🧭 Professional Journey
 
@@ -35,12 +39,10 @@ Delivering React and TypeScript brand websites and contributing to a live Angula
 **Front End Developer Intern** • *Onsite Digital Agency* • `SEP 2025 – DEC 2025`<br/>
 Built 2 production React websites, handled REST APIs and redesigned the internal Attendance Portal.
 
-## ⚙️ Tech Stack
+## 🐝 Tech Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,tailwind,mui,bootstrap&theme=dark" alt="React, Next.js, Angular, TypeScript, JavaScript, Tailwind, MUI, Bootstrap" />
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,postman,git,github&theme=dark" alt="Node.js, Express, MongoDB, Firebase, Postman, Git, GitHub" />
+<img src="./honeycomb.svg" width="90%" alt="React, Next.js, Angular, TypeScript, JavaScript, Tailwind, MUI, Bootstrap, Node.js, Express, MongoDB, Firebase, Postman, Git, GitHub" />
 </div>
 
 ## 🚀 Selected Works
